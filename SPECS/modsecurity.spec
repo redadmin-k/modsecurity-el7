@@ -1,5 +1,5 @@
 Name:           modsecurity
-Version:        3.0.17
+Version:        3.0.18
 Release:        1%{?dist}
 Summary:        ModSecurity v3 library installed under /opt/modsecurity
 
@@ -21,22 +21,16 @@ BuildRequires:  pkgconf-pkg-config
 %endif
 
 BuildRequires:  make
-BuildRequires:  git
-BuildRequires:  autoconf
-BuildRequires:  automake
-BuildRequires:  libtool
 BuildRequires:  pcre2-devel
 BuildRequires:  libxml2-devel
 BuildRequires:  yajl-devel
 BuildRequires:  curl-devel
-BuildRequires:  lmdb-devel
 BuildRequires:  zlib-devel
 
 Requires:       pcre2
 Requires:       libxml2
 Requires:       yajl
 Requires:       libcurl
-Requires:       lmdb-libs
 Requires:       zlib
 
 Provides:       libmodsecurity = %{version}-%{release}
@@ -97,7 +91,6 @@ export CFLAGS="%{optflags}"
 export CXXFLAGS="%{optflags}"
 %endif
 
-./build.sh
 
 %configure \
     --prefix=%{modsec_prefix} \
@@ -217,6 +210,12 @@ test -f %{buildroot}%{modsec_prefix}/share/unicode.mapping || {
 %config(noreplace) %{_sysconfdir}/ld.so.conf.d/modsecurity.conf
 
 %changelog
+* Tue Dec 15 2026 Akiyoshi Kurita <weibu@redadmin.org> - 3.0.18-1
+- Update to ModSecurity v3.0.18
+- Fix 18 security vulnerabilities
+- Fix multiple WAF inspection bypasses and denial-of-service issues
+- Rebuild complete source archive with submodules
+
 * Thu Oct 01 2026 Akiyoshi Kurita <weibu@redadmin.org> - 3.0.17-1
 - Update to ModSecurity v3.0.17
 - Fix multiple security vulnerabilities and WAF inspection bypasses
