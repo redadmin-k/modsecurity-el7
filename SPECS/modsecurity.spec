@@ -1,5 +1,5 @@
 Name:           modsecurity
-Version:        3.0.18
+Version:        3.0.19
 Release:        1%{?dist}
 Summary:        ModSecurity v3 library installed under /opt/modsecurity
 
@@ -210,6 +210,15 @@ test -f %{buildroot}%{modsec_prefix}/share/unicode.mapping || {
 %config(noreplace) %{_sysconfdir}/ld.so.conf.d/modsecurity.conf
 
 %changelog
+* Wed Dec 23 2026 Akiyoshi Kurita <weibu@redadmin.org> - 3.0.19-1
+- Update to ModSecurity v3.0.19
+- Address 53 security advisories
+- Fix multiple WAF bypass and denial-of-service vulnerabilities
+- Harden multipart, XML, and JSON request body processing
+- Improve transformation handling and resource limits
+- Update recommended configuration and security rules
+- Rebuild complete source archive with submodules and pre-generated configure script
+
 * Tue Dec 15 2026 Akiyoshi Kurita <weibu@redadmin.org> - 3.0.18-1
 - Update to ModSecurity v3.0.18
 - Fix 18 security vulnerabilities

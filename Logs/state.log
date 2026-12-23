@@ -1,22 +1,22 @@
-2026-12-15 18:21:45,177 - Mock Version: 6.9
-2026-12-15 18:21:45,180 - Start(bootstrap): chroot init
-2026-12-15 18:21:45,185 - Start(bootstrap): cleaning package manager metadata
-2026-12-15 18:21:45,186 - Finish(bootstrap): cleaning package manager metadata
-2026-12-15 18:21:45,407 - Finish(bootstrap): chroot init
-2026-12-15 18:21:45,408 - Start: chroot init
-2026-12-15 18:21:45,411 - Start: unpacking root cache
-2026-12-15 18:21:48,357 - Finish: unpacking root cache
-2026-12-15 18:21:48,359 - Start: cleaning package manager metadata
-2026-12-15 18:21:48,361 - Finish: cleaning package manager metadata
-2026-12-15 18:21:49,172 - Start: yum update
-2026-12-15 18:21:52,647 - Finish: yum update
-2026-12-15 18:21:52,973 - Finish: chroot init
-2026-12-15 18:21:52,973 - Start: build phase for modsecurity-3.0.18-1.el8.src.rpm
-2026-12-15 18:21:52,974 - Start: build setup for modsecurity-3.0.18-1.el8.src.rpm
-2026-12-15 18:22:08,863 - Finish: build setup for modsecurity-3.0.18-1.el8.src.rpm
-2026-12-15 18:22:08,864 - Start: rpmbuild modsecurity-3.0.18-1.el8.src.rpm
-2026-12-15 18:22:08,867 - Start: Outputting list of installed packages
-2026-12-15 18:22:09,213 - Finish: Outputting list of installed packages
-2026-12-15 18:26:21,513 - Finish: rpmbuild modsecurity-3.0.18-1.el8.src.rpm
-2026-12-15 18:26:21,634 - Finish: build phase for modsecurity-3.0.18-1.el8.src.rpm
-2026-12-15 18:26:21,638 - Finish: run
+2026-12-23 10:58:39,315 - Mock Version: 6.9
+2026-12-23 10:58:39,320 - Start(bootstrap): chroot init
+2026-12-23 10:58:39,667 - Start(bootstrap): cleaning package manager metadata
+2026-12-23 10:58:39,869 - Finish(bootstrap): cleaning package manager metadata
+2026-12-23 10:59:25,609 - Finish(bootstrap): chroot init
+2026-12-23 10:59:25,610 - Start: chroot init
+2026-12-23 10:59:25,615 - Start: unpacking root cache
+2026-12-23 10:59:35,134 - Finish: unpacking root cache
+2026-12-23 10:59:35,136 - Start: cleaning package manager metadata
+2026-12-23 10:59:37,100 - Finish: cleaning package manager metadata
+2026-12-23 10:59:47,790 - Start: yum update
+2026-12-23 11:02:38,275 - Finish: yum update
+2026-12-23 11:05:19,700 - Finish: chroot init
+2026-12-23 11:05:19,701 - Start: build phase for modsecurity-3.0.19-1.el8.src.rpm
+2026-12-23 11:05:19,702 - Start: build setup for modsecurity-3.0.19-1.el8.src.rpm
+2026-12-23 11:19:41,031 - Finish: build setup for modsecurity-3.0.19-1.el8.src.rpm
+2026-12-23 11:19:41,031 - Start: rpmbuild modsecurity-3.0.19-1.el8.src.rpm
+2026-12-23 11:19:41,034 - Start: Outputting list of installed packages
+2026-12-23 11:19:41,397 - Finish: Outputting list of installed packages
+2026-12-23 11:39:29,990 - Finish: rpmbuild modsecurity-3.0.19-1.el8.src.rpm
+2026-12-23 11:39:30,092 - Finish: build phase for modsecurity-3.0.19-1.el8.src.rpm
+2026-12-23 11:39:30,095 - Finish: run
